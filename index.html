@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Rumores RFEF</title>
+<meta name="description" content="Rumores del mercado de Primera y Segunda RFEF, con fecha y enlace a cada medio, y cuentas de X para seguir el mercado.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17100f);--ink:light-dark(#211614,#f7eeec);--soft:light-dark(#6a5652,#c2aca7);--line:light-dark(#e6dad7,#43312e);--tint:light-dark(#f8efec,#251917);--red:#b3122c;--blue:#1549a6;--t:light-dark(#b3122c,#ff8a96);--b:light-dark(#1549a6,#8db4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{height:100%}body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:28px}p{margin:0}
+a{color:inherit}
+.in{max-width:1120px;margin:auto;padding-inline:max(16px,3vw)}
+nav{background:var(--bg);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:12px 14px;min-height:48px;text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:var(--t);color:var(--t)}
+.hero{background:var(--c,var(--red));color:#fff;padding-block:clamp(24px,4vw,44px)}
+.hero .in{display:grid;gap:14px}
+.hero p{max-width:62ch}
+.figs{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:6px}
+.figs b{display:block;font:700 38px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
+main{padding-block:24px 48px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+label{display:grid;gap:4px;font-size:14px;color:var(--soft);flex:1 1 150px}
+label.q{flex:2 1 230px}
+input,select{font:16px Barlow,system-ui,sans-serif;height:46px;padding:0 12px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.row{display:grid;align-items:center;gap:12px;padding:10px 8px;border-bottom:1px solid var(--line);text-decoration:none;min-height:56px}
+a.row:hover{background:var(--tint)}
+.row b{font-weight:600;display:block}.row small,.s{font-size:14px;color:var(--soft)}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+.hd{min-height:0;font-size:14px;color:var(--soft);padding-block:6px}
+.tr{grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr)}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr);gap:8px;align-items:center}
+.mv svg{width:22px}.mv strong{font-weight:600;color:var(--k)}
+h3{font-size:22px;margin:26px 0 4px}
+.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 24px;margin:8px 0 30px}
+.teams>*{padding:12px 4px;border-bottom:1px solid var(--line);min-height:48px;display:flex;justify-content:space-between;gap:8px}
+.teams a{font-weight:600;color:var(--k)}.teams span{color:var(--soft)}
+.yr{grid-template-columns:84px minmax(0,1.3fr) minmax(0,1fr) repeat(4,48px);min-height:0}
+.bar{height:22px;background:var(--tint);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--k)}
+.info{display:flex;flex-wrap:wrap;gap:10px 32px;margin-bottom:22px}.info b{display:block;font-weight:600}.info span{color:var(--soft);font-size:14px}
+.note{background:var(--tint);padding:14px 16px;border-radius:6px;margin:16px 0;max-width:75ch}
+.g{margin-top:34px;padding-bottom:6px;border-bottom:3px solid var(--t)}#l>.g:first-child{margin-top:8px}
+.dor{display:inline-block;min-width:28px;margin-right:8px;padding:0 5px;border-radius:4px;background:var(--c);color:#fff;font:700 17px/24px "Barlow Condensed",sans-serif;text-align:center}
+.ru{padding:18px 4px;border-bottom:1px solid var(--line);display:grid;gap:6px}.ru .mv{max-width:560px}.ru>p{max-width:75ch}.ruh{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.es{font-size:14px;font-weight:600;padding:2px 10px;border-radius:4px;background:var(--tint);border:1px solid var(--line)}.es[data-e="Muy avanzado"]{background:var(--red);border-color:var(--red);color:#fff}.es[data-e="Negociación"]{border-color:var(--t);color:var(--t)}
+footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--soft);font-size:14px}footer p{max-width:80ch}
+.rm{--c:var(--red);--k:var(--t)}.ye{--c:var(--blue);--k:var(--b)}
+@media(max-width:680px){.sq{grid-template-columns:minmax(0,1fr) repeat(3,46px)}.sq .x{display:none}.tr{grid-template-columns:1fr;gap:4px}.yr{grid-template-columns:62px minmax(0,1fr) repeat(3,42px);gap:6px 8px;font-size:15px}.yr .bar{grid-column:2/-1;grid-row:2;height:10px}.yr .x{display:none}nav a{padding-inline:9px;font-size:15px}}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px}
+.cu{display:grid}.cu button,.cu a{text-decoration:none;font:600 16px Barlow,system-ui,sans-serif;text-align:left;padding:10px 12px;min-height:52px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.cu button:hover,.cu a:hover{background:var(--tint)}.cu button[aria-pressed=true]{background:var(--red);color:#fff}.cu small{display:block;font-weight:400;font-size:14px}
+#tl{margin-top:16px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="hero rm"><div class="in"><h1>Rumores de Primera y Segunda RFEF</h1><p>Negociaciones e intereses publicados por la prensa. No son fichajes confirmados.</p><p>Última revisión: <span id="rev"></span></p></div></header>
+<main class="in cols">
+<section><h2>En la prensa</h2><div class="tools" id="f" style="margin-top:12px"></div><div id="l"></div></section>
+<section id="x"><h2>En X</h2><p class="s" id="xt" style="margin:6px 0 10px"></p><div class="cu" id="cu"></div><div id="tl" aria-live="polite"></div></section>
+</main>
+<footer><div class="in"><p>Web no oficial, sin relación con la RFEF, los clubes ni los medios citados. Cada rumor enlaza a su fuente. Si algún dato es incorrecto, abre un aviso en el repositorio para corregirlo o retirarlo.</p></div></footer>
+<script src="rumores.js"></script>
+<script src="cuentas.js"></script>
+<script src="app.js"></script>
+</body></html>
