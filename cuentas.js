@@ -6,5 +6,6 @@ const CUENTAS=[
 {u:'RadarRFEF',n:'Radar RFEF',d:'Categorías RFEF'},
 {u:'primerarfefinfo',n:'Primera Federación Info',d:'Información de Primera RFEF'},
 {u:'somosdebronce',n:'Somos de Bronce',d:'Primera RFEF'},
-{u:'GradaSiete',n:'Grada Siete',d:'Fútbol modesto de Madrid'}
+{u:'GradaSiete',n:'Grada Siete',d:'Fútbol modesto de Madrid'},
+{u:'Futbol_Teruel',n:'Fútbol Teruel',d:'CD Teruel y fútbol de la provincia'}
 ];

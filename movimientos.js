@@ -2,6 +2,9 @@
 // g: grupos de los clubes. pos: Porteros | Defensas | Centrocampistas | Delanteros
 const EF='https://www.esfutbol.net/competiciones-rfef/oficial-';
 const MOVIMIENTOS=[
+{f:'2026-12-30',j:'Alberto Collado',pos:'Centrocampistas',p:'Centrocampista',de:'Águilas FC',a:'Sin equipo',t:'Baja',n:'Rescinde su contrato',g:['Primera RFEF, grupo II'],m:'Murcia Plaza',u:'https://murciaplaza.com/murciaplaza/deportes-murcia/el-joven-centrocampista-alberto-collado-primera-salida-del-aguilas-en-el-mercado-de-invierno'},
+{f:'2026-12-30',j:'Álex Domínguez',pos:'Porteros',p:'Portero',de:'Ponferradina',a:'SD Huesca',t:'Fichaje',n:'Firma hasta junio de 2028',g:['Primera RFEF, grupo I','Primera RFEF, grupo II'],m:'Sport Aragón',u:'https://www.sportaragon.com/futbol-aragon/sd-huesca/primer-movimiento-invernal-sd-huesca-ficha-portero-alex-dominguez-2028/20261230122032165125.html'},
+{f:'2026-12-30',j:'Santi Borikó',pos:'Defensas',p:'Defensa',de:'CD Teruel',a:'Destino sin confirmar',t:'Baja',n:'El club confirma su salida',g:['Primera RFEF, grupo II'],m:'Diario de Teruel',u:'https://www.diariodeteruel.es/deportes/santi-boriko-y-el-cdteruel-no-se-comeran-juntos-el-roscon-de-reyes'},
 {f:'2026-12-30',j:'Víctor Edo',pos:'Defensas',p:'Defensa',de:'CE Europa',a:'Terrassa',t:'Fichaje',n:'Firma hasta 2028',g:['Primera RFEF, grupo II','Segunda RFEF, grupo II'],m:'esFutbol.net',u:EF+'real-jaen-mario-simon-entrenador-77030'},
 {f:'2026-12-30',j:'Ezequiel Vidal',pos:'Delanteros',p:'Extremo',de:'Burgos CF',a:'Recreativo de Huelva',t:'Cesión',n:'Hasta final de temporada',g:['Segunda RFEF, grupo IV'],m:'esFutbol.net',u:'https://www.esfutbol.net/2a-division/oficial-real-jaen-mario-simon-entrenador-77031'},
 {f:'2026-12-29',j:'Dani Sánchez',pos:'Defensas',p:'Lateral izquierdo',de:'Sin equipo',a:'Gimnàstic de Tarragona',t:'Fichaje',n:'Hasta junio de 2027, con opción a otro año',g:['Primera RFEF, grupo II'],m:'Diari Més',u:'https://diarimes.com/es/deportes/nastic/261229/nastic-incorpora-dani-sanchez-reforzar-carril-izquierdo_248621.html'},
@@ -19,5 +22,7 @@ const MOVIMIENTOS=[
 {f:'2026-12-26',j:'Abdel-lah',pos:'Delanteros',p:'Extremo',de:'FC Cartagena',a:'Numancia',t:'Cesión',n:'Hasta final de temporada',g:['Primera RFEF, grupo II','Segunda RFEF, grupo V'],m:'esFutbol.net',u:EF+'cd-numancia-llega-cedido-abdel-lah-77001'},
 {f:'2026-12-24',j:'Javier Avilés',pos:'',p:'',de:'Algeciras CF',a:'Ratchaburi FC',t:'Traspaso',n:'Acuerdo con el club tailandés',g:['Primera RFEF, grupo II'],m:'esFutbol.net',u:EF+'algeciras-cf-javier-aviles-ratchaburi-fc-tailandes-76980'},
 {f:'2026-12-23',j:'Iker Undabarrena',pos:'Centrocampistas',p:'Centrocampista',de:'Incheon United',a:'Mirandés',t:'Fichaje',n:'',g:['Primera RFEF, grupo I'],m:'esFutbol.net',u:EF+'cd-mirandes-firma-iker-undabarrena-76967'},
+{f:'2026-12-22',j:'Relu',pos:'Centrocampistas',p:'Medio centro',de:'CD Teruel',a:'Sin equipo',t:'Baja',n:'Rescinde de mutuo acuerdo',g:['Primera RFEF, grupo II'],m:'Diario de Teruel',u:'https://www.diariodeteruel.es/deportes/la-lesion-de-relu-se-complica-y-mueve-al-cd-teruel-a-dar-la-baja-al-centrocampista-madrileno'},
+{f:'2026-12-15',j:'David Conejero',pos:'',p:'',de:'Orihuela',a:'Destino sin confirmar',t:'Baja',n:'El club anuncia su salida',g:['Segunda RFEF, grupo III'],m:'esFutbol.net',u:EF+'cerezo-osaka-desvinculacion-pablo-machin-76908'},
 {f:'2026-12-23',j:'Pablo Hervías',pos:'Centrocampistas',p:'Centrocampista',de:'',a:'Llanera',t:'Fichaje',n:'Hasta final de temporada',g:['Segunda RFEF, grupo I'],m:'esFutbol.net',u:EF+'ud-llanera-firma-pablo-hervias-76970'}
 ];
