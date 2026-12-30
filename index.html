@@ -1,69 +1,76 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<title>Rumores RFEF</title>
-<meta name="description" content="Rumores del mercado de Primera y Segunda RFEF, con fecha y enlace a cada medio, y cuentas de X para seguir el mercado.">
+<title>Mercado RFEF</title>
+<meta name="description" content="Últimos movimientos y rumores de Primera y Segunda RFEF, con fecha y enlace a cada medio.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Doto:wght@900&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#17100f);--ink:light-dark(#211614,#f7eeec);--soft:light-dark(#6a5652,#c2aca7);--line:light-dark(#e6dad7,#43312e);--tint:light-dark(#f8efec,#251917);--red:#b3122c;--blue:#1549a6;--t:light-dark(#b3122c,#ff8a96);--b:light-dark(#1549a6,#8db4ff)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#08180f);--ink:light-dark(#0d1f15,#eef6f0);--soft:light-dark(#4b5e53,#a7bbaf);--line:light-dark(#d5dfd8,#24402f);--field:light-dark(#fff,#0f2518);--hov:light-dark(#eff7f1,#10291b);--in:light-dark(#08743a,#4fd389);--out:light-dark(#c4201f,#ff8b80);--g:#0a7238;--g2:#0d7f40;--sol:#ffd91a}
 *{box-sizing:border-box;min-width:0}
-html{height:100%}body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(34px,6vw,52px)}h2{font-size:28px}p{margin:0}
-a{color:inherit}
-.in{max-width:1120px;margin:auto;padding-inline:max(16px,3vw)}
-nav{background:var(--bg);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
-nav .in{display:flex;gap:4px;flex-wrap:wrap}
-nav a{padding:12px 14px;min-height:48px;text-decoration:none;font-weight:600;border-bottom:3px solid transparent}
-nav a[aria-current]{border-color:var(--t);color:var(--t)}
-.hero{background:var(--c,var(--red));color:#fff;padding-block:clamp(24px,4vw,44px)}
-.hero .in{display:grid;gap:14px}
-.hero p{max-width:62ch}
-.figs{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:6px}
-.figs b{display:block;font:700 38px/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
-main{padding-block:24px 48px}
-.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
-label{display:grid;gap:4px;font-size:14px;color:var(--soft);flex:1 1 150px}
-label.q{flex:2 1 230px}
-input,select{font:16px Barlow,system-ui,sans-serif;height:46px;padding:0 12px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
-:focus-visible{outline:3px solid var(--b);outline-offset:2px}
-.row{display:grid;align-items:center;gap:12px;padding:10px 8px;border-bottom:1px solid var(--line);text-decoration:none;min-height:56px}
-a.row:hover{background:var(--tint)}
-.row b{font-weight:600;display:block}.row small,.s{font-size:14px;color:var(--soft)}
-.n{text-align:right;font-variant-numeric:tabular-nums}
-.hd{min-height:0;font-size:14px;color:var(--soft);padding-block:6px}
-.tr{grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr)}
-.mv{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr);gap:8px;align-items:center}
-.mv svg{width:22px}.mv strong{font-weight:600;color:var(--k)}
-h3{font-size:22px;margin:26px 0 4px}
-.teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:0 24px;margin:8px 0 30px}
-.teams>*{padding:12px 4px;border-bottom:1px solid var(--line);min-height:48px;display:flex;justify-content:space-between;gap:8px}
-.teams a{font-weight:600;color:var(--k)}.teams span{color:var(--soft)}
-.yr{grid-template-columns:84px minmax(0,1.3fr) minmax(0,1fr) repeat(4,48px);min-height:0}
-.bar{height:22px;background:var(--tint);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--k)}
-.info{display:flex;flex-wrap:wrap;gap:10px 32px;margin-bottom:22px}.info b{display:block;font-weight:600}.info span{color:var(--soft);font-size:14px}
-.note{background:var(--tint);padding:14px 16px;border-radius:6px;margin:16px 0;max-width:75ch}
-.g{margin-top:34px;padding-bottom:6px;border-bottom:3px solid var(--t)}#l>.g:first-child{margin-top:8px}
-.dor{display:inline-block;min-width:28px;margin-right:8px;padding:0 5px;border-radius:4px;background:var(--c);color:#fff;font:700 17px/24px "Barlow Condensed",sans-serif;text-align:center}
-.ru{padding:18px 4px;border-bottom:1px solid var(--line);display:grid;gap:6px}.ru .mv{max-width:560px}.ru>p{max-width:75ch}.ruh{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
-.es{font-size:14px;font-weight:600;padding:2px 10px;border-radius:4px;background:var(--tint);border:1px solid var(--line)}.es[data-e="Muy avanzado"]{background:var(--red);border-color:var(--red);color:#fff}.es[data-e="Negociación"]{border-color:var(--t);color:var(--t)}
-footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--soft);font-size:14px}footer p{max-width:80ch}
-.rm{--c:var(--red);--k:var(--t)}.ye{--c:var(--blue);--k:var(--b)}
-@media(max-width:680px){.sq{grid-template-columns:minmax(0,1fr) repeat(3,46px)}.sq .x{display:none}.tr{grid-template-columns:1fr;gap:4px}.yr{grid-template-columns:62px minmax(0,1fr) repeat(3,42px);gap:6px 8px;font-size:15px}.yr .bar{grid-column:2/-1;grid-row:2;height:10px}.yr .x{display:none}nav a{padding-inline:9px;font-size:15px}}
-.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px}
-.cu{display:grid}.cu button,.cu a{text-decoration:none;font:600 16px Barlow,system-ui,sans-serif;text-align:left;padding:10px 12px;min-height:52px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
-.cu button:hover,.cu a:hover{background:var(--tint)}.cu button[aria-pressed=true]{background:var(--red);color:#fff}.cu small{display:block;font-weight:400;font-size:14px}
-#tl{margin-top:16px}
-@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",sans-serif;font-weight:800;line-height:1;margin:0;text-wrap:balance}
+a{color:inherit}p{margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+.hero{background:repeating-linear-gradient(90deg,var(--g) 0 9vw,var(--g2) 9vw 18vw);color:#fff;position:relative;overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(32px,5vw,68px)}
+h1{font-size:clamp(42px,5.6vw,76px)}.hero p{font-size:18px;max-width:34ch;margin-top:16px}.hero .rev{font-size:15px;margin-top:12px}
+.board{background:#15181a;border-radius:26px;padding:clamp(14px,2vw,22px);box-shadow:14px 18px 0 #05441f}
+.led{background:#050706;border-radius:12px;padding:clamp(16px,2.4vw,28px);display:grid;gap:14px;min-height:286px;align-content:center}
+.led b{font:900 clamp(29px,3.9vw,50px)/1.02 Doto,"Courier New",monospace;color:var(--sol);overflow-wrap:anywhere}
+.led div{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:center;font:900 clamp(20px,2.2vw,29px)/1.1 Doto,"Courier New",monospace}
+.led .o{color:#ff6257}.led .i{color:#3dea86}.led small{font:500 15px/1.4 Figtree,sans-serif;color:#cfd8d2}
+.led .o svg,.led .i svg{color:inherit}.led svg{width:26px;height:26px}
+.ctl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;font-size:15px;color:#cfd8d2}
+.ctl button{width:48px;height:44px;border:0;border-radius:10px;background:#2b3033;color:#fff;cursor:pointer;display:grid;place-items:center}.ctl button:hover{background:#3b4246}.ctl svg{width:20px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding-block:12px}
+nav{display:flex;gap:4px;margin-right:auto}nav a{font-weight:700;text-decoration:none;padding:10px 12px;border-radius:8px}nav a:hover{background:var(--hov)}
+input,select{font:500 16px Figtree,system-ui,sans-serif;height:44px;border:1px solid var(--soft);border-radius:8px;background:var(--field);color:var(--ink);padding:0 12px;max-width:100%}
+input{width:210px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+section{padding-block:clamp(36px,5vw,64px)}
+h2{font-size:clamp(36px,4.4vw,54px)}.sub{color:var(--soft);margin-top:8px;max-width:62ch}
+.dia{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;margin-top:28px}
+.dia h3{font-size:30px;padding-top:14px}
+.mo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:6px 24px;align-items:center;padding:14px 12px;border-top:1px solid var(--line)}
+.mo:hover{background:var(--hov)}
+.mo strong{font:700 25px/1.05 "Big Shoulders Display","Arial Narrow",sans-serif;display:block}
+.mo small,.ru small{font-size:14px;color:var(--soft)}
+.va{display:grid;gap:2px;font-weight:600}.va span{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;align-items:center}.va svg{width:16px;height:16px}.o svg{color:var(--out)}.i svg{color:var(--in)}
+.va i{font-style:normal}.ti{font-weight:700;display:block}
+.rum{background:light-dark(#fff3a8,#2a2807)}.rum .sub,.rum small{color:light-dark(#575014,#d2cc97)}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:28px}
+.ru{background:light-dark(#fff,#16150a);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.ru h3{font-size:29px}.ru small{margin-top:auto}
+.es{align-self:start;font-weight:700;font-size:14px;padding:3px 10px;border-radius:6px;background:light-dark(#ece9d5,#35331d)}
+.es[data-e="Muy avanzado"]{background:#0a7238;color:#fff}.es[data-e="Negociación"]{background:var(--sol);color:#1d1a00}.es[data-e=Descartado]{text-decoration:line-through}
+.cu{background:#0a7238;color:#fff}.cu .sub{color:#e0f2e6}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 32px;margin-top:22px}
+.cg a{text-decoration:none;padding:16px 0;border-top:1px solid #ffffff59;display:block}.cg a:hover b{text-decoration:underline}
+.cg b{font:800 29px/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;display:block;overflow-wrap:anywhere}.cg a:first-child b{color:var(--sol)}
+.no{padding:22px 0;color:var(--soft)}
+footer{padding-block:28px;font-size:15px;color:var(--soft)}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.dia{grid-template-columns:minmax(0,1fr);gap:8px}.led{min-height:220px}.board{box-shadow:8px 10px 0 #05441f}}
+@media(max-width:640px){html{scroll-padding-top:70px}.bar{position:static}.mo{grid-template-columns:minmax(0,1fr);padding-inline:0}nav{width:100%;margin-left:-12px}.bar input,.bar label.g{width:100%}.bar label.g select{width:100%}.bar label.p{flex:1}.bar label.p select{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header class="hero rm"><div class="in"><h1>Rumores de Primera y Segunda RFEF</h1><p>Negociaciones e intereses publicados por la prensa. No son fichajes confirmados.</p><p>Última revisión: <span id="rev"></span></p></div></header>
-<main class="in cols">
-<section><h2>En la prensa</h2><div class="tools" id="f" style="margin-top:12px"></div><div id="l"></div></section>
-<section id="x"><h2>En X</h2><p class="s" id="xt" style="margin:6px 0 10px"></p><div class="cu" id="cu"></div><div id="tl" aria-live="polite"></div></section>
+<header class="hero">
+<svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff" stroke-width="5" aria-hidden="true"><path d="M600-20v560M1220 110h-190v300h190M1030 190a95 95 0 0 0 0 140"/><circle cx="600" cy="260" r="125"/><circle cx="600" cy="260" r="5" fill="#fff"/></svg>
+<div class="in"><div><h1>El mercado de Primera y Segunda RFEF</h1><p>Quién llega, quién se va y qué se rumorea. Cada noticia lleva su fecha y su medio.</p><p class="rev">Última revisión: <span id="rev"></span></p></div>
+<div class="board" aria-label="Últimos movimientos"><div class="led" id="led" aria-live="polite"></div><div class="ctl"><button type="button" id="an" aria-label="Movimiento más reciente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3"><path d="M13 3l-7 7 7 7"/></svg></button><span id="ct"></span><button type="button" id="si" aria-label="Movimiento anterior en fecha"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 3l7 7-7 7"/></svg></button></div></div></div>
+</header>
+<div class="bar"><div class="in"><nav aria-label="Secciones"><a href="#movimientos">Movimientos</a><a href="#rumores">Rumores</a><a href="#cuentas">Cuentas</a></nav>
+<label class="g"><span class="vh">Buscar jugador o club</span><input id="q" type="search" autocomplete="off" placeholder="Jugador o club"></label>
+<label class="p"><span class="vh">Grupo</span><select id="gr"><option value="">Todos los grupos</option></select></label>
+<label class="p"><span class="vh">Posición</span><select id="li"><option value="">Todas las posiciones</option><option>Porteros</option><option>Defensas</option><option>Centrocampistas</option><option>Delanteros</option></select></label></div></div>
+<main>
+<section id="movimientos"><div class="in"><h2>Últimos movimientos</h2><p class="sub">Altas, cesiones y bajas que el medio enlazado da por oficiales. No están todas las de la categoría.</p><div id="ml"></div></div></section>
+<section id="rumores" class="rum"><div class="in"><h2>Rumores</h2><p class="sub">Intereses y negociaciones publicados por la prensa. No son fichajes confirmados.</p><div class="rg" id="rl"></div></div></section>
+<section id="cuentas" class="cu"><div class="in"><h2>Cuentas que hablan de fichajes</h2><p class="sub">Se abren en X.</p><div class="cg" id="cl"></div></div></section>
 </main>
-<footer><div class="in"><p>Web no oficial, sin relación con la RFEF, los clubes ni los medios citados. Cada rumor enlaza a su fuente. Si algún dato es incorrecto, abre un aviso en el repositorio para corregirlo o retirarlo.</p></div></footer>
-<script src="rumores.js"></script>
-<script src="cuentas.js"></script>
-<script src="app.js"></script>
+<footer><div class="in"><p>Web no oficial, sin relación con la RFEF, los clubes ni los medios citados. Si un dato es incorrecto, <a href="https://github.com/AdrianRuiz93/rumores-rfef/issues">avisa aquí</a> para corregirlo o retirarlo.</p></div></footer>
+<script src="movimientos.js"></script><script src="rumores.js"></script><script src="cuentas.js"></script><script src="app.js"></script>
 </body></html>

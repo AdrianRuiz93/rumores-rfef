@@ -1,9 +1,10 @@
 # Rumores RFEF
 
-Web estática con rumores de mercado de Primera y Segunda RFEF, cada uno con fecha y enlace a su medio, y cuentas de X que publican sobre estas categorías.
+Web estática con los últimos movimientos y rumores de Primera y Segunda RFEF, cada uno con fecha y enlace a su medio, y cuentas de X que publican sobre estas categorías.
 
+- `movimientos.js`: altas, cesiones y bajas oficiales.
 - `rumores.js`: lista de rumores.
-- `cuentas.js`: cuentas de X y opción de mostrar sus publicaciones.
+- `cuentas.js`: cuentas de X.
 - `index.html` y `app.js`: la página.
 
 Para ponerla en línea: Settings → Pages → Deploy from a branch → `main`, carpeta `/ (root)`.
