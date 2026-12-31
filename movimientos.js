@@ -2,6 +2,8 @@
 // g: grupos de los clubes. pos: Porteros | Defensas | Centrocampistas | Delanteros
 const EF='https://www.esfutbol.net/competiciones-rfef/oficial-';
 const MOVIMIENTOS=[
+{f:'2026-12-29',j:'Antonio Santos',pos:'Centrocampistas',p:'Medio centro',de:'Atlético Central',a:'Bollullos (Tercera RFEF)',t:'Fichaje',n:'Hasta final de temporada',g:['Segunda RFEF, grupo IV'],m:'Sports Huelva',u:'https://sportshuelva.com/el-bollullos-cf-apuntala-su-centro-del-campo-con-el-fichaje-sub-23-de-antonio-santos/'},
+{f:'2026-12-10',j:'Miguel Capitas, Capi',pos:'Centrocampistas',p:'Media punta',de:'',a:'Atlético Central',t:'Fichaje',n:'La temporada pasada jugó en el Mérida',g:['Segunda RFEF, grupo IV'],m:'Atlético Central',u:'https://www.atleticocentral.com/noticias/miguel-capitas-capi-nuevo-fichaje-club-atletico-central'},
 {f:'2026-12-31',j:'Dani Herrera',pos:'Delanteros',p:'Delantero',de:'Yeclano Deportivo',a:'Córdoba CF (Segunda División)',t:'Fichaje',n:'Firma dos temporadas',g:['Segunda RFEF, grupo III'],m:'Córdoba CF',u:'https://www.cordobacf.com/noticias/dani-herrera-apuesta-de-futuro-del-cordoba-cf-para-el-ataque'},
 {f:'2026-12-30',j:'Ryunosuke Sato',pos:'Centrocampistas',p:'Centrocampista',de:'Valencia Mestalla',a:'Eldense (Segunda División)',t:'Cesión',n:'Hasta el 30 de junio de 2027. Tenía ficha del filial',g:['Segunda RFEF, grupo III'],m:'Actualidad Valencia',u:'https://actualidadvalencia.com/ryunosuke-sato-cesion-eldense-valencia/'},
 {f:'2026-12-28',j:'Pablo García',pos:'Defensas',p:'Central',de:'CE Europa',a:'Betis Deportivo',t:'Traspaso',n:'Firma hasta 2029',g:['Primera RFEF, grupo II','Segunda RFEF, grupo IV'],m:'MundoBetis',u:'https://mundobetis.com/2026/12/28/el-betis-ficha-a-pablo-garcia-para-reforzar-la-defensa-de-su-filial/'},

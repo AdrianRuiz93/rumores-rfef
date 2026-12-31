@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='31/12/2026, 15:20';
+const REVISADO='31/12/2026, 16:20';
 const RUMORES=[
 {f:'2026-12-22',j:'Moha Keita',pos:'Delanteros',p:'Extremo',de:'Real Jaén CF',a:'Córdoba, Granada, Andorra o Mallorca',g:['Primera RFEF, grupo II'],e:'Interés',x:'Han sonado esos clubes, pero el Jaén dice que no ha llegado ninguna oferta. La Grada descarta contactos del Espanyol.',m:'Diario Jaén',u:'https://www.diariojaen.es/deportes/el-real-jaen-busca-soluciones-para-recuperar-el-rumbo-LP11789031'},
 {f:'2026-12-22',j:'Hassan Kashietu',pos:'Delanteros',p:'Extremo',de:'A prueba',a:'Real Jaén CF',g:['Primera RFEF, grupo II'],e:'Negociación',x:'Está a prueba y el club cree que seguramente se quede.',m:'Diario Jaén',u:'https://www.diariojaen.es/deportes/el-real-jaen-busca-soluciones-para-recuperar-el-rumbo-LP11789031'},
