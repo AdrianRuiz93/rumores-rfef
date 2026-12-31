@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='31/12/2026, 12:20';
+const REVISADO='31/12/2026, 13:20';
 const RUMORES=[
 {f:'2026-12-27',j:'Jesse Bisiwu',pos:'Delanteros',p:'Extremo',de:'Barcelona B',a:'Destino sin confirmar',g:['Segunda RFEF, grupo II'],e:'Interés',x:'El Barça valora cederlo este invierno. Se interesan el Ajax, el Glasgow Rangers y un club francés, sin contactos formales.',m:'SocBlaugrana',u:'https://socblaugrana.com/barca-atletic/el-barca-plantea-ceder-a-jesse-bisiwu-este-invierno/'},
 {f:'2026-12-23',j:'Moha Keita',pos:'Delanteros',p:'Extremo',de:'Real Jaén CF',a:'Espanyol (Primera División)',g:['Primera RFEF, grupo II'],e:'Descartado',x:'Su nombre sonó para el Espanyol, pero La Grada asegura que no hay contacto ni negociación.',m:'La Grada',u:'https://lagrada.org/espanyol-diario-rumores-mercado-fichajes-invierno-enero-2027/'},
