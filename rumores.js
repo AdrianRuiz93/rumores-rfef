@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='31/12/2026, 10:20';
+const REVISADO='31/12/2026, 11:20';
 const RUMORES=[
 {f:'2026-12-30',j:'Ognjen Teofilović',pos:'Delanteros',p:'Delantero',de:'Compostela',a:'Fin de su cesión del Lugo',g:['Segunda RFEF, grupo I','Primera RFEF, grupo I'],e:'Interés',x:'Está cedido por el Lugo hasta final de temporada. El medio ve posible que la cesión acabe en enero, sin nada confirmado.',m:'Minuto Noventa',u:'https://minutonoventa.com/teofilovic-lugo-cesion-compostela-armental-vilela-enero-2027/'},
 {f:'2026-12-29',j:'Lucas Núñez',pos:'Centrocampistas',p:'Centrocampista',de:'Eibar (cedido)',a:'Valencia Mestalla',g:['Segunda RFEF, grupo III'],e:'Muy avanzado',x:'Cortaría su cesión en el Eibar para jugar en el Mestalla. La operación está avanzada, según el medio, pero no es oficial.',m:'Esport Base',u:'https://esportbase.valenciaplaza.com/2026/12/29/lucas-nunez-podria-ser-el-fichaje-sorpresa-de-invierno-para-el-valencia-mestalla/'},
