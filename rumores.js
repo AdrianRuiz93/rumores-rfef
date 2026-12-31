@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='31/12/2026, 18:20';
+const REVISADO='31/12/2026, 19:20';
 const RUMORES=[
 {f:'2026-12-31',j:'Javi Villar',pos:'Centrocampistas',p:'Medio centro',de:'Albacete (Segunda División)',a:'Real Murcia',g:['Primera RFEF, grupo II'],e:'Descartado',x:'El jugador tiene un acuerdo con el Celta Fortuna, según el medio, aunque el Albacete no ha cerrado su salida.',m:'El Digital de Albacete',u:'https://www.eldigitaldealbacete.com/2026/12/31/etxeberria-habla-de-javi-villar-en-pleno-enquistamiento-de-su-salida-del-albacete/'},
 {f:'2026-12-23',j:'Martín Calderón',pos:'',p:'',de:'Sin equipo',a:'Xerez',g:['Segunda RFEF, grupo IV'],e:'Negociación',x:'Entrena con el Xerez desde noviembre y es el más cercano a firmar, según el medio.',m:'Andalucía Información',u:'https://www.andaluciainformacion.es/jerez/jerez-deportes/relacionan-varios-nombres-xerez-cd-antes-inicio-mercado-fichajes/202612231153023573978.html'},
