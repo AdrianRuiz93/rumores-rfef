@@ -2,6 +2,7 @@
 // g: grupos de los clubes. pos: Porteros | Defensas | Centrocampistas | Delanteros
 const EF='https://www.esfutbol.net/competiciones-rfef/oficial-';
 const MOVIMIENTOS=[
+{f:'2027-01-01',j:'Du Yuezheng',pos:'Delanteros',p:'Delantero',de:'Chongqing Tonglianglong (China)',a:'Marbella',t:'Vuelta',n:'Termina su cesión en China. La noticia no aclara si seguirá en el Marbella',g:['Segunda RFEF, grupo IV'],m:'esFutbol.net',u:'https://www.esfutbol.net/competiciones-rfef/marbella-fc-du-yuezheng-cierra-periodo-cedido-chongqing-tonglianglong-77047'},
 {f:'2026-11-04',j:'Gabriel Iancu',pos:'Delanteros',p:'Delantero',de:'Sin dato',a:'Terrassa',t:'Fichaje',n:'Puede debutar desde el 1 de enero de 2027',g:['Segunda RFEF, grupo II'],m:'MónTerrassa',u:'https://monterrassa.cat/esports/futbol/terrassa-fc-fitxa-davanter-amb-experiencia-champions-league-541078/'},
 {f:'2026-12-31',j:'Alexis García',pos:'Delanteros',p:'Atacante',de:'UE Sant Andreu',a:'Eldense (Segunda División)',t:'Traspaso',n:'El Eldense paga su cláusula. Firma hasta 2029',g:['Primera RFEF, grupo II'],m:'Diario de Alicante',u:'https://diariodealicante.net/eldense-alexis-garcia-clausula-sant-andreu/'},
 {f:'2026-12-27',j:'David Cabezas',pos:'Delanteros',p:'Delantero',de:'Atlético Astorga',a:'Destino sin confirmar',t:'Baja',n:'Acuerdo para terminar el contrato',g:['Segunda RFEF, grupo I'],m:'Astorga Digital',u:'https://www.astorgadigital.com/el-atletico-astorga-se-despide-de-david-cabezas/'},

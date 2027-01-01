@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='01/01/2027, 15:20';
+const REVISADO='01/01/2027, 16:20';
 const RUMORES=[
 {f:'2026-12-30',j:'Álvaro Lemos',pos:'Defensas',p:'Lateral',de:'Sin equipo',a:'Compostela',g:['Segunda RFEF, grupo I'],e:'Interés',x:'Podría volver al club, pero antes tendría que quedar libre una ficha sénior. Su último equipo fue el Granada.',m:'Muchacalidad',u:'https://muchacalidad.com/alvaro-lemos-sd-compostela-tres-posibles-salidas-solo-armental-abriria-sitio/'},
 {f:'2026-12-30',j:'Adrián Armental',pos:'Delanteros',p:'Extremo',de:'Compostela',a:'Sin destino conocido',g:['Segunda RFEF, grupo I'],e:'Interés',x:'El Correo Gallego lo incluye entre las tres posibles salidas del club. No hay nada anunciado.',m:'MinutoNoventa',u:'https://minutonoventa.com/teofilovic-lugo-cesion-compostela-armental-vilela-enero-2027/'},
