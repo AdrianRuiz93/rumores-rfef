@@ -2,6 +2,8 @@
 // g: grupos de los clubes. pos: Porteros | Defensas | Centrocampistas | Delanteros
 const EF='https://www.esfutbol.net/competiciones-rfef/oficial-';
 const MOVIMIENTOS=[
+{f:'2026-12-31',j:'Alexis García',pos:'Delanteros',p:'Atacante',de:'UE Sant Andreu',a:'Eldense (Segunda División)',t:'Traspaso',n:'El Eldense paga su cláusula. Firma hasta 2029',g:['Primera RFEF, grupo II'],m:'Diario de Alicante',u:'https://diariodealicante.net/eldense-alexis-garcia-clausula-sant-andreu/'},
+{f:'2026-12-27',j:'David Cabezas',pos:'Delanteros',p:'Delantero',de:'Atlético Astorga',a:'Destino sin confirmar',t:'Baja',n:'Acuerdo para terminar el contrato',g:['Segunda RFEF, grupo I'],m:'Astorga Digital',u:'https://www.astorgadigital.com/el-atletico-astorga-se-despide-de-david-cabezas/'},
 {f:'2026-12-31',j:'Omar Ouhdadi',pos:'Delanteros',p:'Extremo',de:'AD Alcorcón',a:'Mallorca (Segunda División)',t:'Traspaso',n:'El Mallorca paga su cláusula. Firma hasta 2030',g:['Primera RFEF, grupo II'],m:'EFE, en Infobae',u:'https://www.infobae.com/espana/agencias/2026/12/31/el-mallorca-cierra-2026-con-el-fichaje-de-omar-ouhdadi/'},
 {f:'2026-12-31',j:'Víctor Corral',pos:'Centrocampistas',p:'Medio centro',de:'Europa FC (Gibraltar)',a:'Numancia',t:'Fichaje',n:'Hasta final de temporada',g:['Segunda RFEF, grupo V'],m:'Tribuna de Soria',u:'https://www.tribunasoria.com/noticias/472231/el-cd-numancia-ficha-al-mediocentro-victor-corral-hasta-final-de-temporada'},
 {f:'2026-12-31',j:'Iván Moreno',pos:'',p:'',de:'Numancia',a:'Destino sin confirmar',t:'Baja',n:'Sale de mutuo acuerdo',g:['Segunda RFEF, grupo V'],m:'El Mirón de Soria',u:'https://elmirondesoria.es/deportes/c-d-numancia/el-numancia-se-mueve-para-reforzar-su-plantilla-en-mercado-de-invierno'},
