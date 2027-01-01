@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='01/01/2027, 21:20';
+const REVISADO='01/01/2027, 22:20';
 const RUMORES=[
 {f:'2027-01-01',j:'Enrique Herrero',pos:'Delanteros',p:'Delantero',de:'Algeciras CF',a:'Orihuela',g:['Primera RFEF, grupo II','Segunda RFEF, grupo III'],e:'Muy avanzado',x:'Ya ha salido del Algeciras y Deportes Al Minuto lo sitúa en el Orihuela, que todavía no lo ha hecho oficial.',m:'Algeciras al Minuto',u:'https://algecirasalminuto.com/articulo/actualidad-algeciras/nueve-minutos-en-liga-y-cuatro-meses-en-la-plantilla-enrique-herrero-abandona-el-algeciras-cf/'},
 {f:'2026-11-24',j:'Flavio Ribeiro',pos:'Delanteros',p:'Extremo izquierdo',de:'CE Europa',a:'AD Alcorcón',g:['Primera RFEF, grupo II'],e:'Interés',x:'Su llegada en enero dependía de que el Alcorcón vendiera antes a un jugador. El primero en contarlo fue @MercatoFUTCAT en X.',m:'VIP Deportivo',u:'https://vipdeportivo.es/flavio-ribeiro-apunta-al-alcorcon/'},
