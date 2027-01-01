@@ -2,6 +2,7 @@
 // g: grupos de los clubes. pos: Porteros | Defensas | Centrocampistas | Delanteros
 const EF='https://www.esfutbol.net/competiciones-rfef/oficial-';
 const MOVIMIENTOS=[
+{f:'2026-11-04',j:'Gabriel Iancu',pos:'Delanteros',p:'Delantero',de:'Sin dato',a:'Terrassa',t:'Fichaje',n:'Puede debutar desde el 1 de enero de 2027',g:['Segunda RFEF, grupo II'],m:'MónTerrassa',u:'https://monterrassa.cat/esports/futbol/terrassa-fc-fitxa-davanter-amb-experiencia-champions-league-541078/'},
 {f:'2026-12-31',j:'Alexis García',pos:'Delanteros',p:'Atacante',de:'UE Sant Andreu',a:'Eldense (Segunda División)',t:'Traspaso',n:'El Eldense paga su cláusula. Firma hasta 2029',g:['Primera RFEF, grupo II'],m:'Diario de Alicante',u:'https://diariodealicante.net/eldense-alexis-garcia-clausula-sant-andreu/'},
 {f:'2026-12-27',j:'David Cabezas',pos:'Delanteros',p:'Delantero',de:'Atlético Astorga',a:'Destino sin confirmar',t:'Baja',n:'Acuerdo para terminar el contrato',g:['Segunda RFEF, grupo I'],m:'Astorga Digital',u:'https://www.astorgadigital.com/el-atletico-astorga-se-despide-de-david-cabezas/'},
 {f:'2026-12-31',j:'Omar Ouhdadi',pos:'Delanteros',p:'Extremo',de:'AD Alcorcón',a:'Mallorca (Segunda División)',t:'Traspaso',n:'El Mallorca paga su cláusula. Firma hasta 2030',g:['Primera RFEF, grupo II'],m:'EFE, en Infobae',u:'https://www.infobae.com/espana/agencias/2026/12/31/el-mallorca-cierra-2026-con-el-fichaje-de-omar-ouhdadi/'},
