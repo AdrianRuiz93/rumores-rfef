@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='02/01/2027, 12:20';
+const REVISADO='02/01/2027, 13:20';
 const RUMORES=[
 {f:'2026-12-30',j:'Dani Romera',pos:'Delanteros',p:'Delantero',de:'Borac Banja Luka (Bosnia)',a:'Reddis',g:['Segunda RFEF, grupo II'],e:'Negociación',x:'El Reus tenía el fichaje muy adelantado el 28 de diciembre y dos días después seguía interesado, sin acuerdo anunciado. Antes tendría que salir algún jugador.',m:'Diari de Tarragona',u:'https://www.diaridetarragona.com/deportes/reus-fc-reddis/279070/bomba-mercado-invierno-reus-fc-reddis-dani-romera.html'},
 {f:'2026-12-30',j:'Alya Camara',pos:'Delanteros',p:'Delantero',de:'Reddis',a:'Sin destino conocido',g:['Segunda RFEF, grupo II'],e:'Interés',x:'Lo quieren varios clubes, que el medio no nombra. Su cláusula es de 60.000 euros y el Reus no podría frenarlo si alguien la paga.',m:'Diari de Tarragona',u:'https://www.diaridetarragona.com/deportes/reus-fc-reddis/278948/alya-camara-enciende-alarmas-mercado-invierno-reus.html'},

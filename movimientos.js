@@ -2,6 +2,7 @@
 // g: grupos de los clubes. pos: Porteros | Defensas | Centrocampistas | Delanteros
 const EF='https://www.esfutbol.net/competiciones-rfef/oficial-';
 const MOVIMIENTOS=[
+{f:'2026-12-28',j:'Guti',pos:'',p:'',de:'Hércules CF',a:'La Nucía',t:'Cesión',n:'Hasta final de temporada',g:['Primera RFEF, grupo II','Segunda RFEF, grupo III'],m:'Hércules CF',u:'https://herculesdealicantecf.com/guti-cedido-a-la-nucia-hasta-el-final-de-esta-temporada/'},
 {f:'2026-12-31',j:'JJ Gabriel',pos:'Delanteros',p:'Extremo o mediapunta',de:'Manchester United',a:'Real Madrid Castilla',t:'Fichaje',n:'Contrato hasta 2029, según la prensa',g:['Primera RFEF, grupo II'],m:'ElNacional.cat',u:'https://www.elnacional.cat/es/deportes/real-madrid-cierra-ano-haciendo-oficial-fichaje-jj-gabriel-joya-manchester-united_1747134_102.html'},
 {f:'2026-12-30',j:'Ignacio Tellechea',pos:'Delanteros',p:'Extremo izquierdo',de:'CP Cacereño',a:'CF Rayo Majadahonda',t:'Fichaje',n:'Firma hasta junio de 2028',g:['Primera RFEF, grupo I','Primera RFEF, grupo II'],m:'Rayo Majadahonda',u:'https://www.rayomajadahonda.com/post/ignacio-tellechea-nuevo-jugador-del-cf-rayo-majadahonda'},
 {f:'2026-11-06',j:'Bebé',pos:'Delanteros',p:'Extremo',de:'Sin equipo',a:'CD Teruel',t:'Fichaje',n:'Hasta final de temporada. Su último equipo fue la UD Ibiza',g:['Primera RFEF, grupo II'],m:'Sport Aragón',u:'https://www.sportaragon.com/futbol-aragon/primera-rfef/cd-teruel/oficial-bebe-exjugador-real-zaragoza-ficha-cd-teruel/20261106110514162539.html'},
