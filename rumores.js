@@ -1,5 +1,5 @@
 // Rumores: solo lo publicado por un medio o por @Adrianruiztv, siempre con fecha y enlace. estado: Interés | Negociación | Muy avanzado | Descartado
-const REVISADO='02/01/2027, 09:20';
+const REVISADO='02/01/2027, 10:20';
 const RUMORES=[
 {f:'2027-01-01',j:'Joe Riley',pos:'Centrocampistas',p:'Centrocampista',de:'Algeciras CF',a:'Orihuela',g:['Primera RFEF, grupo II','Segunda RFEF, grupo III'],e:'Muy avanzado',x:'El Algeciras ultima su salida y el Orihuela es el destino más probable. Todavía no está firmado.',m:'Deportes Al Minuto',u:'https://www.deportesalminuto.es/algeciras-cf/algeciras-joe-riley-orihuela/'},
 {f:'2027-01-01',j:'Aimar Blázquez',pos:'Delanteros',p:'Delantero',de:'Valencia (Primera División)',a:'Real Madrid Castilla',g:['Primera RFEF, grupo II'],e:'Interés',x:'El Real Madrid ha preguntado por él para el Castilla, sin oferta por ahora. Rijeka y Celje sí han enviado propuestas.',m:'El Goldigital',u:'https://www.elgoldigital.com/futbol/valencia-cf/aimar-blazquez-valencia-rijeka-celje-dovbyk-cesion'},
